@@ -1,24 +1,30 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hemakanth — Software Developer</title>
-<meta name="description" content="Portfolio of Hemakanth, Software Developer.">
+<title>Hemakanth — DevOps Engineer</title>
+<meta name="description" content="Portfolio of Hemakanth, Aspiring DevOps Engineer focused on Cloud, CI/CD, Automation, and Monitoring.">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
 <div class="grid-overlay" aria-hidden="true"></div>
 
 <nav class="nav">
   <a href="#top" class="nav__brand">hemakanth<span class="accent">.</span>dev</a>
+
   <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
     <span></span><span></span><span></span>
   </button>
+
   <ul class="nav__links" id="navLinks">
     <li><a href="#about"><span class="idx">01</span> about</a></li>
     <li><a href="#stack"><span class="idx">02</span> stack</a></li>
@@ -33,9 +39,19 @@
   <!-- HERO -->
   <section class="hero">
     <div class="hero__content">
-      <p class="eyebrow">// software developer</p>
-      <h1 class="hero__title">Hemakanth<br><span class="accent">builds things</span> that run in production.</h1>
-      <p class="hero__sub">I design and ship reliable backend systems and clean, fast web interfaces — then write the tests so nobody has to find out the hard way.</p>
+      <p class="eyebrow">// aspiring devops engineer</p>
+
+      <h1 class="hero__title">
+        Hemakanth<br>
+        <span class="accent">automates systems</span> and builds reliable deployments.
+      </h1>
+
+      <p class="hero__sub">
+        I work with Linux, Docker, Jenkins, AWS, and monitoring tools to build,
+        automate, deploy, and troubleshoot applications. Focused on DevOps
+        engineering and cloud infrastructure.
+      </p>
+
       <div class="hero__cta">
         <a href="#projects" class="btn btn--primary">View projects</a>
         <a href="#contact" class="btn btn--ghost">Get in touch</a>
@@ -49,12 +65,22 @@
         <span class="dot dot--green"></span>
         <span class="terminal__title">hemakanth@dev: ~</span>
       </div>
+
       <div class="terminal__body" id="terminalBody">
         <p><span class="prompt">$</span> <span class="cmd">whoami</span></p>
-        <p class="out">Hemakanth — Software Developer</p>
+        <p class="out">Hemakanth — Aspiring DevOps Engineer</p>
+
         <p><span class="prompt">$</span> <span class="cmd">cat focus.txt</span></p>
-        <p class="out">Backend systems, clean APIs, developer tooling.<br>Currently open to new opportunities.</p>
-        <p><span class="prompt">$</span> <span class="cmd" id="typedCmd"></span><span class="cursor" id="cursor">▌</span></p>
+        <p class="out">
+          CI/CD pipelines, cloud infrastructure, automation,<br>
+          containerization, monitoring and troubleshooting.
+        </p>
+
+        <p>
+          <span class="prompt">$</span>
+          <span class="cmd" id="typedCmd"></span>
+          <span class="cursor" id="cursor">▌</span>
+        </p>
       </div>
     </div>
   </section>
@@ -62,17 +88,31 @@
   <!-- ABOUT -->
   <section class="section" id="about">
     <p class="section__label"><span class="idx">01</span> about</p>
+
     <div class="about">
-      <p class="about__lead">I'm a software developer who likes systems that are boring in the best way — predictable, observable, and easy for the next person to reason about.</p>
-      <p>I work across the stack, from data models and APIs to the interfaces people actually click on. I care about readable code, honest documentation, and shipping in small, reversible steps. Outside of work I'm usually reading changelogs, tinkering with side projects, or trying to shave another second off a build.</p>
+      <p class="about__lead">
+        I'm an aspiring DevOps Engineer focused on automating application
+        delivery and building reliable, maintainable infrastructure.
+      </p>
+
+      <p>
+        I work with Linux, Git, Docker, Jenkins, AWS fundamentals, and
+        infrastructure monitoring. I've built hands-on projects involving
+        containerized applications, CI/CD pipelines, persistent storage,
+        Prometheus metrics, and Grafana dashboards. I enjoy troubleshooting
+        technical issues, understanding how systems work, and improving
+        deployment workflows through automation.
+      </p>
+
       <div class="about__facts">
         <div class="fact">
           <span class="fact__num">2+</span>
-          <span class="fact__label">projects shipped</span>
+          <span class="fact__label">hands-on projects</span>
         </div>
+
         <div class="fact">
           <span class="fact__num">IN</span>
-          <span class="fact__label">based in India, remote-friendly</span>
+          <span class="fact__label">based in India, open to relocation</span>
         </div>
       </div>
     </div>
@@ -82,39 +122,48 @@
   <section class="section" id="stack">
     <p class="section__label"><span class="idx">02</span> stack</p>
     <h2 class="section__title">stack.json</h2>
+
     <div class="stack-grid">
+
       <div class="stack-group">
-        <h3>"front end languages"</h3>
+        <h3>"cloud & infrastructure"</h3>
         <ul>
-          <li>Html</li>
-          <li>Css</li>
-          <li>Javascript</li>
+          <li>AWS fundamentals</li>
+          <li>Terraform basics</li>
+          <li>Cloud infrastructure</li>
         </ul>
       </div>
+
       <div class="stack-group">
-        <h3>"languages"</h3>
+        <h3>"devops & automation"</h3>
+        <ul>
+          <li>Docker</li>
+          <li>Jenkins</li>
+          <li>Ansible</li>
+          <li>Git & GitHub</li>
+        </ul>
+      </div>
+
+      <div class="stack-group">
+        <h3>"monitoring & systems"</h3>
+        <ul>
+          <li>Linux</li>
+          <li>Prometheus</li>
+          <li>Grafana</li>
+          <li>Kubernetes basics</li>
+        </ul>
+      </div>
+
+      <div class="stack-group">
+        <h3>"programming & databases"</h3>
         <ul>
           <li>Python</li>
-          <li>Basic java</li>
+          <li>Bash basics</li>
           <li>SQL</li>
+          <li>FastAPI</li>
         </ul>
       </div>
-      <div class="stack-group">
-        <h3>"frameworks&libraries"</h3>
-        <ul>
-          <li>React</li>
-          <li>Numpy</li>
-          <li>Pandas</li>
-        </ul>
-      </div>
-      <div class="stack-group">
-        <h3>"tools"</h3>
-        <ul>
-          <li>Git</li>
-          <li>Git hub</li>
-          <li>Basic Linux</li>
-        </ul>
-      </div>
+
     </div>
   </section>
 
@@ -186,6 +235,7 @@
     <h2 class="section__title">git log --oneline</h2>
 
     <div class="timeline">
+
       <div class="commit">
         <div class="commit__hash">1</div>
         <div class="commit__body">
@@ -193,76 +243,99 @@
             <h3>Python Developer Intern — SkillNexis</h3>
             <span class="commit__date">1 month</span>
           </div>
-          <p>Short description of your role and impact: what you built, owned, or improved. One or two lines is enough.</p>
+          <p>
+            Worked on Python development tasks, writing and improving
+            application code while strengthening backend development skills.
+          </p>
         </div>
       </div>
+
       <div class="commit">
         <div class="commit__hash">2</div>
         <div class="commit__body">
           <div class="commit__head">
-            <h3>Full stack web developer Intern — elevence skills</h3>
+            <h3>Full Stack Web Developer Intern — Elevence Skills</h3>
             <span class="commit__date">20 days</span>
           </div>
-          <p>Short description of the internship — the team, the project, and a concrete outcome or thing you shipped.</p>
+          <p>
+            Gained practical experience with web application development,
+            frontend-backend integration, and application workflows.
+          </p>
         </div>
       </div>
+
       <div class="commit">
         <div class="commit__hash">3</div>
         <div class="commit__body">
           <div class="commit__head">
-            <h3>Python Developer intern-internspark</h3>
+            <h3>Python Developer Intern — InternSpark</h3>
             <span class="commit__date">1 month</span>
           </div>
-          <p>Relevant coursework, honors, or activities worth mentioning.</p>
+          <p>
+            Completed Python development tasks and practical exercises,
+            improving programming and problem-solving skills.
+          </p>
         </div>
       </div>
-    </div>
-     <div class="timeline">
+
       <div class="commit">
         <div class="commit__hash">4</div>
         <div class="commit__body">
           <div class="commit__head">
-            <h3>Embedded software intern — soft nexis</h3>
+            <h3>Embedded Software Intern — Soft Nexis</h3>
             <span class="commit__date">1 month</span>
           </div>
-          <p>Short description of your role and impact: what you built, owned, or improved. One or two lines is enough.</p>
+          <p>
+            Gained exposure to embedded software development and
+            hardware-software integration through practical technical work.
+          </p>
         </div>
-      </div> <div class="timeline">
+      </div>
+
       <div class="commit">
         <div class="commit__hash">5</div>
         <div class="commit__body">
           <div class="commit__head">
-            <h3>Embedded&Iot Intern — Technotron</h3>
-            <span class="commit__date">2 month</span>
+            <h3>Embedded & IoT Intern — Technotron</h3>
+            <span class="commit__date">2 months</span>
           </div>
-          <p>Short description of your role and impact: what you built, owned, or improved. One or two lines is enough.</p>
+          <p>
+            Worked with embedded systems and IoT concepts, gaining practical
+            experience with hardware interfacing and development workflows.
+          </p>
         </div>
       </div>
+
+    </div>
   </section>
 
   <!-- CONTACT -->
-  
-     <section class="section" id="contact">
+  <section class="section" id="contact">
     <p class="section__label"><span class="idx">05</span> contact</p>
- 
+
     <div class="contact-card">
       <h2 class="contact-card__title">&gt; Let's build something.</h2>
- 
+
       <p class="contact-card__desc">
-        Open to new roles, freelance work, and interesting problems. The fastest way to reach me is directly via my inbox.
+        Looking for DevOps Engineer Intern, Cloud Support Intern, and Junior
+        DevOps opportunities where I can contribute to automation,
+        deployment, and infrastructure operations.
       </p>
- 
+
       <ul class="contact-card__list">
         <li>
           <span class="contact-card__key">Email</span>
-          <a href="mailto:hemakanthreddy916@gmail.com" class="contact-card__email">hemakanthreddy916@gmail.com</a>
+          <a href="mailto:hemakanthreddy916@gmail.com" class="contact-card__email">
+            hemakanthreddy916@gmail.com
+          </a>
         </li>
+
         <li>
           <span class="contact-card__key">Status</span>
-          <span class="contact-card__status">Available for opportunities</span>
+          <span class="contact-card__status">Open to DevOps & Cloud opportunities</span>
         </li>
       </ul>
- 
+
       <div class="contact-card__links">
         <a href="https://github.com/Hemakanthreddy" target="_blank" rel="noopener">GitHub</a>
         <a href="https://linkedin.com/in/hemakanth-reddy" target="_blank" rel="noopener">LinkedIn</a>
@@ -270,12 +343,15 @@
       </div>
     </div>
   </section>
+
 </main>
- 
+
 <footer class="footer">
   <p>designed &amp; built by Hemakanth · <span id="year"></span></p>
 </footer>
- 
+
 <script src="script.js"></script>
+
 </body>
 </html>
+```
