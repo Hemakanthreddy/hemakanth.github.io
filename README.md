@@ -14,7 +14,7 @@ Open `index.html` and swap in your real name, bio, projects, experience, and con
 1. Create a repo named exactly `hemakanth.github.io` on GitHub.
 2. Push these files to the `main` branch (see commands below).
 3. Go to repo Settings → Pages → confirm source is `main` / root.
-4. Your site will be live at https://hemakanth.github.io within a few minutes.
+4. Your site will be live at https://hemakanthreddy.github.io/hemakanth.github.io/ within a few minutes.
 
 ```bash
 git init
