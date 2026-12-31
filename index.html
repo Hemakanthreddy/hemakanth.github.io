@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 
 <body>
@@ -194,11 +194,11 @@
 
       <article class="project project--wide">
         <div class="slider">
-          <img src="images/spendwise-dashboard.jpg" alt="SpendWise dashboard with spending totals and category chart" class="slide active" data-label="Dashboard" width="1200" height="610">
-          <img src="images/spendwise-api-docs.jpg" alt="SpendWise REST API documentation" class="slide" data-label="API docs" width="1200" height="610" loading="lazy">
+          <img src="images/spendwise-dashboard.jpg?v=2" alt="SpendWise dashboard" class="slide active" data-label="Dashboard" width="1200" height="610">
+          <img src="images/spendwise-api-docs.jpg?v=2" alt="SpendWise REST API documentation" class="slide" data-label="API docs" width="1200" height="611">
           <div class="slider__bar">
             <button type="button" data-dir="-1" aria-label="Previous screenshot">←</button>
-            <span id="slideLabel" aria-live="polite">1 / 2 · Dashboard</span>
+            <span class="slider__label" aria-live="polite">1 / 2 · Dashboard</span>
             <button type="button" data-dir="1" aria-label="Next screenshot">→</button>
           </div>
         </div>
@@ -230,7 +230,18 @@
       </article>
 
       <article class="project project--wide">
-      <h3 class="project__name">Job Application Tracker</h3>
+      <div class="slider">
+          <img src="images/tracker-dashboard.jpg?v=2" alt="Job tracker dashboard with sample data" class="slide active" data-label="Dashboard" width="1200" height="610">
+          <img src="images/tracker-applications.jpg?v=2" alt="Job tracker application list with sample data" class="slide" data-label="Applications" width="1200" height="610">
+          <img src="images/tracker-ai.jpg?v=2" alt="Job tracker AI assistant panel" class="slide" data-label="AI assistant" width="1200" height="610">
+          <div class="slider__bar">
+            <button type="button" data-dir="-1" aria-label="Previous screenshot">←</button>
+            <span class="slider__label" aria-live="polite">1 / 3 · Dashboard</span>
+            <button type="button" data-dir="1" aria-label="Next screenshot">→</button>
+          </div>
+        </div>
+
+        <h3 class="project__name">Job Application Tracker</h3>
 
       <p class="project__desc">
         Developed a job application management system using Python, FastAPI,
@@ -309,7 +320,7 @@
   <p>designed &amp; built by Hemakanth · <span id="year"></span></p>
 </footer>
 
-<script src="script.js"></script>
+<script src="script.js?v=2"></script>
 
 </body>
 </html>

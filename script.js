@@ -59,16 +59,18 @@ if (typedCmdEl && !reduceMotion) {
   typedCmdEl.textContent = commandToType;
 }
 
-// Screenshot slider
-const slides = document.querySelectorAll('.slide');
-let current = 0;
-document.querySelectorAll('[data-dir]').forEach(btn => btn.addEventListener('click', () => {
-  slides[current].classList.remove('active');
-  current = (current + Number(btn.dataset.dir) + slides.length) % slides.length;
-  slides[current].classList.add('active');
-  document.getElementById('slideLabel').textContent =
-    `${current + 1} / ${slides.length} · ${slides[current].dataset.label}`;
-}));
+// Screenshot sliders (one per project)
+document.querySelectorAll('.slider').forEach(slider => {
+  const slides = slider.querySelectorAll('.slide');
+  const label = slider.querySelector('.slider__label');
+  let current = 0;
+  slider.querySelectorAll('[data-dir]').forEach(btn => btn.addEventListener('click', () => {
+    slides[current].classList.remove('active');
+    current = (current + Number(btn.dataset.dir) + slides.length) % slides.length;
+    slides[current].classList.add('active');
+    label.textContent = `${current + 1} / ${slides.length} · ${slides[current].dataset.label}`;
+  }));
+});
 
 // Pipeline explorer
 const steps = document.querySelectorAll('.step');
