@@ -244,18 +244,20 @@
         <h3 class="project__name">Job Application Tracker</h3>
 
       <p class="project__desc">
-        Developed a job application management system using Python, FastAPI,
-        PostgreSQL, HTML, CSS, and JavaScript. Implemented CRUD operations,
-        application status tracking, and dashboard statistics.
+        A job application tracker built with FastAPI and PostgreSQL, with CRUD, search, filters, status tracking and dashboard statistics. Its AI assistant auto-fills the form from a job posting, suggests a status from recruiter emails, estimates resume match, drafts messages and answers questions in a read-only chat box. It runs on a built-in rule-based engine by default, with optional support for a local Ollama model.
       </p>
 
-      <ul class="project__stack">
-        <li>Python</li>
-        <li>FastAPI</li>
-        <li>PostgreSQL</li>
-        <li>HTML/CSS</li>
-        <li>JavaScript</li>
-      </ul>
+      <ul class="project__stack"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>SQLAlchemy</li><li>Pydantic</li><li>REST API</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>scikit-learn</li><li>MLflow</li><li>Ollama (optional)</li><li>GitHub Actions</li><li>pytest</li><li>Ruff</li><li>Git</li><li>GitHub</li></ul>
+
+      <details>
+        <summary>Read case study</summary>
+        <ul>
+          <li>Trained an email status classifier (TF-IDF and logistic regression) on synthetic data: 88% accuracy on 50 hand-written test emails.</li>
+          <li>Added an evaluation gate in GitHub Actions that fails the build if AI quality, speed or token budgets slip.</li>
+          <li>Tracked training runs with MLflow and built a monitoring page for latency, failures, cache hits and tokens.</li>
+          <li>278 automated tests, with linting in CI.</li>
+        </ul>
+      </details>
 
       <div class="project__links">
         <a href="https://job-application-tracker-2-v9ow.onrender.com/" target="_blank" rel="noopener">Live site ↗</a>
