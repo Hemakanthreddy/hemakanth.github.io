@@ -31,7 +31,7 @@ if (reduceMotion) {
         observer.unobserve(entry.target);
       }
     });
-  }, { threshold: 0.15 });
+  }, { threshold: 0 });
 
   sections.forEach(s => observer.observe(s));
 }
@@ -58,3 +58,24 @@ if (typedCmdEl && !reduceMotion) {
 } else if (typedCmdEl) {
   typedCmdEl.textContent = commandToType;
 }
+
+// Screenshot slider
+const slides = document.querySelectorAll('.slide');
+let current = 0;
+document.querySelectorAll('[data-dir]').forEach(btn => btn.addEventListener('click', () => {
+  slides[current].classList.remove('active');
+  current = (current + Number(btn.dataset.dir) + slides.length) % slides.length;
+  slides[current].classList.add('active');
+  document.getElementById('slideLabel').textContent =
+    `${current + 1} / ${slides.length} · ${slides[current].dataset.label}`;
+}));
+
+// Pipeline explorer
+const steps = document.querySelectorAll('.step');
+steps.forEach(step => step.addEventListener('click', () => {
+  steps.forEach(s => {
+    s.classList.toggle('active', s === step);
+    s.setAttribute('aria-pressed', s === step);
+  });
+  document.getElementById('stepText').textContent = step.dataset.text;
+}));

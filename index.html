@@ -8,7 +8,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="style.css">
 </head>
@@ -25,11 +25,12 @@
   </button>
 
   <ul class="nav__links" id="navLinks">
-    <li><a href="#about"><span class="idx">01</span> about</a></li>
-    <li><a href="#stack"><span class="idx">02</span> stack</a></li>
-    <li><a href="#projects"><span class="idx">03</span> projects</a></li>
-    <li><a href="#experience"><span class="idx">04</span> experience</a></li>
-    <li><a href="#contact"><span class="idx">05</span> contact</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#stack">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact" class="nav__cta">Contact ↗</a></li>
   </ul>
 </nav>
 
@@ -37,22 +38,13 @@
 
   <!-- HERO -->
   <section class="hero">
+    <p class="hero__word" aria-hidden="true">PORTFOLIO</p>
+
     <div class="hero__content">
-      <p class="eyebrow">// aspiring devops engineer</p>
-
-      <h1 class="hero__title">
-        Hemakanth<br>
-        <span class="accent">automates systems</span> and builds reliable deployments.
-      </h1>
-
-      <p class="hero__sub">
-        I work with Linux, Docker, Jenkins, AWS, and monitoring tools to build,
-        automate, deploy, and troubleshoot applications. Focused on DevOps
-        engineering and cloud infrastructure.
-      </p>
-
+      <p class="hero__hello">Hello, I’m</p>
+      <h1 class="hero__title">Hemakanth<span class="accent">.</span></h1>
       <div class="hero__cta">
-        <a href="#projects" class="btn btn--primary">View projects</a>
+        <a href="#projects" class="btn btn--primary">See my work ↓</a>
         <a href="#contact" class="btn btn--ghost">Get in touch</a>
       </div>
     </div>
@@ -82,45 +74,73 @@
         </p>
       </div>
     </div>
+
+    <div class="hero__role">
+      <p class="eyebrow">India</p>
+      <p class="hero__job">DevOps<br>&amp; Cloud</p>
+      <a href="#contact">Available for work ↗</a>
+    </div>
   </section>
 
   <!-- ABOUT -->
-  <section class="section" id="about">
-    <p class="section__label"><span class="idx">01</span> about</p>
-
+  <section class="section split" id="about">
+    <div>
+      <p class="section__label"><span class="idx">01</span> / ABOUT</p>
+    <h2 class="display">Behind <em><br>the build.</em></h2>
+    </div>
     <div class="about">
-      <p class="about__lead">
-        I'm an aspiring DevOps Engineer focused on automating application
-        delivery and building reliable, maintainable infrastructure.
-      </p>
-
-      <p>
-        I work with Linux, Git, Docker, Jenkins, AWS fundamentals, and
-        infrastructure monitoring. I've built hands-on projects involving
-        containerized applications, CI/CD pipelines, persistent storage,
-        Prometheus metrics, and Grafana dashboards. I enjoy troubleshooting
-        technical issues, understanding how systems work, and improving
-        deployment workflows through automation.
-      </p>
-
-      <div class="about__facts">
-        <div class="fact">
-          <span class="fact__num">2+</span>
-          <span class="fact__label">hands-on projects</span>
-        </div>
-
-        <div class="fact">
-          <span class="fact__num">IN</span>
-          <span class="fact__label">based in India, open to relocation</span>
-        </div>
+      <p class="about__lead">I'm Hemakanth, an aspiring DevOps Engineer and final-year ECE student.</p>
+      <p>I work with Linux, Git, Docker, Jenkins, Kubernetes and monitoring tools. I've built hands-on projects with containerized applications, CI/CD pipelines, persistent storage, Prometheus metrics and Grafana dashboards. I enjoy troubleshooting, understanding how systems work and improving deployments through automation.</p>
+      <p>I'm open to relocation and looking for DevOps and Cloud Support opportunities.</p>
+      <div class="hero__cta">
+        <a href="https://github.com/Hemakanthreddy" target="_blank" rel="noopener" class="btn btn--primary">GitHub ↗</a>
+        <a href="https://linkedin.com/in/hemakanth-reddy" target="_blank" rel="noopener" class="btn btn--primary">LinkedIn ↗</a>
       </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section" id="experience">
+    <p class="section__label"><span class="idx">02</span> / EXPERIENCE</p>
+    <h2 class="display">Hands-on <em>experience.</em></h2>
+    <div class="cards">
+      <article class="card">
+        <p class="card__meta">✦ Nov – Dec 2026</p>
+        <h3>Codomax Digital Solutions</h3>
+        <p class="card__role">Cloud Computing &amp; DevOps Intern</p>
+        <p>Completed the Cloud Computing and DevOps virtual internship programme and received the completion certificate.</p>
+      </article>
+      <article class="card">
+        <p class="card__meta">✦ 2026</p>
+        <h3>RabTech Academy</h3>
+        <p class="card__role">Virtual Intern</p>
+        <p>Completed the assigned tasks in a self-paced, project-based virtual internship and received the completion certificate.</p>
+      </article>
+      <article class="card">
+        <p class="card__meta">✦ 1 month</p>
+        <h3>SkillNexis</h3>
+        <p class="card__role">Python Developer Intern</p>
+        <p>Worked on Python development tasks, writing and improving application code while strengthening backend development skills.</p>
+      </article>
+      <article class="card">
+        <p class="card__meta">✦ 1 month</p>
+        <h3>InternSpark</h3>
+        <p class="card__role">Python Developer Intern</p>
+        <p>Completed Python development tasks and practical exercises, improving programming and problem-solving skills.</p>
+      </article>
+      <article class="card">
+        <p class="card__meta">✦ 2 months</p>
+        <h3>Technotran Solutions</h3>
+        <p class="card__role">Embedded & IoT Intern</p>
+        <p>Worked with embedded systems and IoT concepts, gaining practical experience with hardware interfacing and development workflows.</p>
+      </article>
     </div>
   </section>
 
   <!-- STACK -->
   <section class="section" id="stack">
-    <p class="section__label"><span class="idx">02</span> stack</p>
-    <h2 class="section__title">stack.json</h2>
+    <p class="section__label"><span class="idx">03</span> / SKILLS</p>
+    <h2 class="display">My <em>stack.</em></h2>
 
     <div class="stack-grid">
 
@@ -136,7 +156,7 @@
       <div class="stack-group">
         <h3>"devops & automation"</h3>
         <ul>
-          <li>Docker</li>
+          <li>Docker &amp; Docker Compose</li>
           <li>Jenkins</li>
           <li>Ansible</li>
           <li>Git & GitHub</li>
@@ -149,7 +169,7 @@
           <li>Linux</li>
           <li>Prometheus</li>
           <li>Grafana</li>
-          <li>Kubernetes basics</li>
+          <li>Kubernetes (kind)</li>
         </ul>
       </div>
 
@@ -158,7 +178,7 @@
         <ul>
           <li>Python</li>
           <li>Bash basics</li>
-          <li>SQlite</li>
+          <li>SQLite</li>
           <li>FastAPI</li>
         </ul>
       </div>
@@ -166,69 +186,50 @@
     </div>
   </section>
 
- 
-<!-- PROJECTS -->
-<section class="section" id="projects">
-  <p class="section__label"><span class="idx">03</span> projects</p>
-  <h2 class="section__title">~/projects</h2>
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <p class="section__label"><span class="idx">04</span> / PROJECTS</p>
+    <h2 class="display">What I've <em>built.</em></h2>
+    <div class="projects">
 
-  <div class="projects">
+      <article class="project project--wide">
+        <div class="slider">
+          <img src="images/spendwise-dashboard.jpg" alt="SpendWise dashboard with spending totals and category chart" class="slide active" data-label="Dashboard" width="1200" height="610">
+          <img src="images/spendwise-api-docs.jpg" alt="SpendWise REST API documentation" class="slide" data-label="API docs" width="1200" height="610" loading="lazy">
+          <div class="slider__bar">
+            <button type="button" data-dir="-1" aria-label="Previous screenshot">←</button>
+            <span id="slideLabel" aria-live="polite">1 / 2 · Dashboard</span>
+            <button type="button" data-dir="1" aria-label="Next screenshot">→</button>
+          </div>
+        </div>
 
-    <!-- PROJECT 1: SPENDWISE APPLICATION -->
-    <article class="project">
-      <div class="project__path">project_01</div>
-      <h3 class="project__name">SpendWise — Expense Tracker</h3>
+        <div class="project__split">
+          <div>
+            <h3 class="project__name">SpendWise — Expense Tracker with DevOps Pipeline</h3>
+            <p class="project__desc">A full-stack expense tracker built with FastAPI and SQLite (REST APIs, CRUD, spending summaries). I containerized it, automated build, publishing and deployment with Jenkins, ran it on Kubernetes with persistent storage, and added Prometheus and Grafana monitoring.</p>
+            <ul class="project__stack"><li>Python</li><li>FastAPI</li><li>SQLite</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git</li><li>GitHub</li><li>Docker</li><li>Docker Compose</li><li>Jenkins</li><li>Docker Hub</li><li>Kubernetes</li><li>kind</li><li>kubectl</li><li>Prometheus</li><li>Grafana</li><li>Linux (Fedora)</li></ul>
+            <details>
+              <summary>Read case study</summary>
+              <ul>
+                <li>Verified that data survives container restarts, deletion and recreation.</li>
+                <li>Verified that the API returns HTTP 200 and keeps data after a Pod is replaced.</li>
+                <li>Troubleshot Docker build network issues, Docker permissions, Jenkins–Docker integration and pipeline errors.</li>
+              </ul>
+            </details>
+            <div class="project__links">
+              <a href="https://spendwise-expense-tracker-udp2.onrender.com/" target="_blank" rel="noopener">Live site ↗</a>
+              <a href="https://github.com/Hemakanthreddy/spendwise-expense-tracker" target="_blank" rel="noopener">Source ↗</a>
+            </div>
+          </div>
+          <div class="pipeline">
+            <p class="eyebrow">Explore the pipeline</p>
+            <div class="pipeline__steps"><button type="button" class="step active" data-text="Code and the Jenkinsfile live on GitHub. Jenkins checks out the repository to start a build." aria-pressed="true">01 Git</button><button type="button" class="step" data-text="The pipeline compiles the Python files to catch syntax errors before building anything." aria-pressed="false">02 Jenkins</button><button type="button" class="step" data-text="Builds a Python slim image that runs as a non-root user, tagged with the build number." aria-pressed="false">03 Docker</button><button type="button" class="step" data-text="Pushes the versioned image, with login details held in Jenkins credentials." aria-pressed="false">04 Docker Hub</button><button type="button" class="step" data-text="Updates the deployment on a local kind cluster, waits for the rollout, then smoke tests the API. A PVC keeps the SQLite data." aria-pressed="false">05 Kubernetes</button><button type="button" class="step" data-text="Prometheus scrapes the FastAPI /metrics endpoint and Grafana shows it on dashboards." aria-pressed="false">06 Monitoring</button></div>
+            <p class="project__desc" id="stepText" aria-live="polite">Code and the Jenkinsfile live on GitHub. Jenkins checks out the repository to start a build.</p>
+          </div>
+        </div>
+      </article>
 
-      <p class="project__desc">
-        Developed a full-stack expense tracking application using Python,
-        FastAPI, SQLite, HTML, CSS, and JavaScript. Implemented REST APIs,
-        CRUD operations, and spending summaries with persistent database storage.
-      </p>
-
-      <ul class="project__stack">
-        <li>Python</li>
-        <li>FastAPI</li>
-        <li>SQLite</li>
-        <li>HTML/CSS</li>
-        <li>JavaScript</li>
-      </ul>
-
-      <div class="project__links">
-        <a href="https://spendwise-expense-tracker-udp2.onrender.com/" target="_blank" rel="noopener">Live site ↗</a>
-        <a href="https://github.com/Hemakanthreddy/spendwise-expense-tracker" target="_blank" rel="noopener">Source ↗</a>
-      </div>
-    </article>
-
-    <!-- PROJECT 2: SPENDWISE DEVOPS -->
-    <article class="project">
-      <div class="project__path">project_02</div>
-      <h3 class="project__name">SpendWise — DevOps & CI/CD</h3>
-
-      <p class="project__desc">
-        Containerized the SpendWise application using Docker and Docker Compose,
-        configured persistent storage and non-root container execution, and
-        automated build, validation, Docker Hub publishing, and deployment
-        through a Jenkins CI/CD pipeline. Integrated Prometheus and Grafana
-        for application metrics, dashboards, and alert monitoring.
-      </p>
-
-      <ul class="project__stack">
-        <li>Docker</li>
-        <li>Jenkins</li>
-        <li>Docker Hub</li>
-        <li>Prometheus</li>
-        <li>Grafana</li>
-        <li>Linux</li>
-      </ul>
-
-      <div class="project__links">
-        <a href="https://github.com/Hemakanthreddy/spendwise-expense-tracker" target="_blank" rel="noopener">Source ↗</a>
-      </div>
-    </article>
-
-    <!-- PROJECT 3: JOB APPLICATION TRACKER -->
-    <article class="project">
-      <div class="project__path">project_03</div>
+      <article class="project project--wide">
       <h3 class="project__name">Job Application Tracker</h3>
 
       <p class="project__desc">
@@ -242,7 +243,7 @@
         <li>FastAPI</li>
         <li>PostgreSQL</li>
         <li>HTML/CSS</li>
-        <li>Javascript</li>
+        <li>JavaScript</li>
       </ul>
 
       <div class="project__links">
@@ -250,95 +251,25 @@
         <a href="https://github.com/Hemakanthreddy/job-application-tracker" target="_blank" rel="noopener">Source ↗</a>
       </div>
     </article>
-
-  </div>
-</section>
-
+    </div>
   </section>
 
-  <!-- EXPERIENCE -->
-  <section class="section" id="experience">
-    <p class="section__label"><span class="idx">04</span> experience</p>
-    <h2 class="section__title">git log --oneline</h2>
-
-    <div class="timeline">
-
-      <div class="commit">
-        <div class="commit__hash">1</div>
-        <div class="commit__body">
-          <div class="commit__head">
-            <h3>Python Developer Intern — SkillNexis</h3>
-            <span class="commit__date">1 month</span>
-          </div>
-          <p>
-            Worked on Python development tasks, writing and improving
-            application code while strengthening backend development skills.
-          </p>
-        </div>
-      </div>
-
-      <div class="commit">
-        <div class="commit__hash">2</div>
-        <div class="commit__body">
-          <div class="commit__head">
-            <h3>Full Stack Web Developer Intern — Elevence Skills</h3>
-            <span class="commit__date">20 days</span>
-          </div>
-          <p>
-            Gained practical experience with web application development,
-            frontend-backend integration, and application workflows.
-          </p>
-        </div>
-      </div>
-
-      <div class="commit">
-        <div class="commit__hash">3</div>
-        <div class="commit__body">
-          <div class="commit__head">
-            <h3>Python Developer Intern — InternSpark</h3>
-            <span class="commit__date">1 month</span>
-          </div>
-          <p>
-            Completed Python development tasks and practical exercises,
-            improving programming and problem-solving skills.
-          </p>
-        </div>
-      </div>
-
-      <div class="commit">
-        <div class="commit__hash">4</div>
-        <div class="commit__body">
-          <div class="commit__head">
-            <h3>Embedded Software Intern — Soft Nexis</h3>
-            <span class="commit__date">1 month</span>
-          </div>
-          <p>
-            Gained exposure to embedded software development and
-            hardware-software integration through practical technical work.
-          </p>
-        </div>
-      </div>
-
-      <div class="commit">
-        <div class="commit__hash">5</div>
-        <div class="commit__body">
-          <div class="commit__head">
-            <h3>Embedded & IoT Intern — Technotron</h3>
-            <span class="commit__date">2 months</span>
-          </div>
-          <p>
-            Worked with embedded systems and IoT concepts, gaining practical
-            experience with hardware interfacing and development workflows.
-          </p>
-        </div>
-      </div>
-
+  <!-- EDUCATION -->
+  <section class="section" id="education">
+    <p class="section__label"><span class="idx">05</span> / EDUCATION</p>
+    <h2 class="display">My <em>education.</em></h2>
+    <div class="cards">
+      <article class="card">
+        <p class="card__meta">✦ Final year · Rajampet</p>
+        <h3>B.Tech, Electronics &amp; Communication Engineering</h3>
+        <p>Annamacharya Institute of Technology and Sciences</p>
+      </article>
     </div>
   </section>
 
   <!-- CONTACT -->
   <section class="section" id="contact">
-    <p class="section__label"><span class="idx">05</span> contact</p>
+    <p class="section__label"><span class="idx">06</span> / CONTACT</p>
 
     <div class="contact-card">
       <h2 class="contact-card__title">&gt; Let's build something.</h2>
@@ -366,7 +297,8 @@
       <div class="contact-card__links">
         <a href="https://github.com/Hemakanthreddy" target="_blank" rel="noopener">GitHub</a>
         <a href="https://linkedin.com/in/hemakanth-reddy" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="#" target="_blank" rel="noopener" class="contact-card__resume">Resume ↗</a>
+        <!-- Add resume.pdf to the repo, then uncomment:
+        <a href="resume.pdf" target="_blank" rel="noopener">Resume ↗</a> -->
       </div>
     </div>
   </section>
@@ -381,4 +313,3 @@
 
 </body>
 </html>
-```
